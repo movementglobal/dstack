@@ -1,0 +1,4 @@
+interface:
+  display_name: "DSTACK"
+  short_description: "Design, build, and verify polished product journeys"
+  default_prompt: "Use $dstack to define what wow looks like for this flow, build it, and verify it on the devices people use."
